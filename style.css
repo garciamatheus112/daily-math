@@ -1,0 +1,68 @@
+* {
+    box-sizing: border-box;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    gap: 20px;
+}
+
+body {
+    background-color: #f2f0eb;
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    color: #252525;
+    font-size: 40px;
+}
+
+p {
+    color: #666666;
+    font-size: 18px;
+}
+
+button {
+    background-color: #252525;
+    color: white;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 8px;
+}
+
+.titulo-principal {
+    color: #3b5ccc;
+}
+
+.secao-desafio {
+    background-color: #e8edff;
+    padding: 30px;
+    border: 2px solid #3b5ccc;
+    margin: 20px;
+    width: 500px;
+    height: 280px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+}
+
+.secao-desempenho {
+    background-color: #eeeeee;
+}
+
+
+.titulo-destaque {
+    color: #e63946;
+    font-size: 50px;
+}
+
+@media (max-width: 768px) {
+    main {
+        grid-template-columns: 1fr;
+    }
+}
